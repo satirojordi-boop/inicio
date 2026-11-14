@@ -130,8 +130,8 @@
     "icono": "💻"
   },
   {
-    "nombre": "Casajas",
-    "url": "http://100.70.193.17:8770/",
+    "nombre": "Cajas Despacho",
+    "url": "127.0.0.1:8770",
     "icono": "🛠️"
   }
 ]
