@@ -128,10 +128,5 @@
     "nombre": "Hermes web",
     "url": "http://192.168.0.22:9120/?profile=admin#/",
     "icono": "💻"
-  },
-  {
-    "nombre": "Cajas Despacho",
-    "url": "127.0.0.1:8770",
-    "icono": "🛠️"
   }
 ]
