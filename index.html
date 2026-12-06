@@ -190,6 +190,7 @@ const RUTA = "sitios.json";
 /* Respaldo embebido: si sitios.json no se puede leer (p.ej. abriendo este
    archivo con doble clic, sin servidor) la pagina sigue mostrando los accesos. */
 const SITIOS_RESPALDO = [
+  {"nombre": "Mis pestañas", "url": "http://127.0.0.1:8765/", "icono": "🗂️"},
   {"nombre": "La Vanguardia", "url": "https://www.lavanguardia.com", "icono": "🌐"},
   {"nombre": "Regió 7", "url": "https://www.regio7.cat", "icono": "🌐"},
   {"nombre": "Manresa Diari", "url": "https://www.manresadiari.cat/", "icono": "🌐"},
@@ -211,10 +212,11 @@ const SITIOS_RESPALDO = [
   {"nombre": "Vento", "url": "https://cloud.vento.build/workspace/networks/satiro_jordi?chatContact=vento_agent&chatConversation=satiro_jordi%40hotmail.com--vento_agent--20260725_065837_7fb&tabs=link-aHR0cHM6Ly9jbG91ZC52ZW50by5idWlsZC9uZXR3b3Jrcy9zYXRpcm9fam9yZGkvYXBwcy9yb2JvdC12aXRyaW5hLXYwLjktZGVidWcuYXBr%3ADescargar+Robot+Vitrina+v0.9", "icono": "🌐"},
   {"nombre": "Github", "url": "https://github.com/satirojordi-boop", "icono": "🌐"},
   {"nombre": "descargar Instagarm", "url": "https://sssinstagram.com/es/reels-downloader", "icono": "🌐"},
+  {"nombre": "Descargador YouTube", "url": "http://127.0.0.1:8080", "icono": "📥"},
   {"nombre": "perplexi", "url": "https://www.perplexity.ai/?login-new=false&login-source=floatingSignup", "icono": "🌐"},
   {"nombre": "Gemini", "url": "https://gemini.google.com/app", "icono": "🌐"},
   {"nombre": "Copilot", "url": "https://copilot.microsoft.com/", "icono": "🌐"},
-  {"nombre": "Descargador YouTube", "url": "http://127.0.0.1:8080", "icono": "📥"}
+  {"nombre": "Hermes web", "url": "http://192.168.0.22:9120/?profile=admin#/", "icono": "💻"}
 ];
 const WORKER_URL = "https://guardar-sitios.satiro-jordi.workers.dev";
 let draggedIndex = -1;
